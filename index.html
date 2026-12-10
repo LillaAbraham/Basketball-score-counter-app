@@ -1,0 +1,34 @@
+<html>
+  <head>
+    <title>Basketball Scorecard</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/dseg@0.46.0/css/dseg.css">
+    <link rel="stylesheet" href="index.css">
+  </head>
+  <body>
+        <div class = "container">
+            <div class= "scoreboard">    
+                <div class = "scorecard">
+                    <h3>HOME</h3>
+                    <p class = "score" id="home-score">0</p>
+                    <div class = "buttons">
+                        <button class = "add-button" onclick = "add1home()">+1</button>
+                        <button class = "add-button" onclick = "add2home()">+2</button>
+                        <button class = "add-button" onclick = "add3home()">+3</button>
+                    </div>
+                </div>
+                <div class = "scorecard">
+                    <h3>GUEST</h3>
+                    <p class = "score" id="guest-score">0</p>
+                    <div class = "buttons">
+                        <button class = "add-button" onclick = "add1guest()">+1</button>
+                        <button class = "add-button" onclick = "add2guest()">+2</button>
+                        <button class = "add-button" onclick = "add3guest()">+3</button>
+                    </div>
+                </div>
+            </div>
+            <button class = "reset-button" onclick = "reset()">RESET</button>
+        </div> 
+        
+       <script src="index.js"></script>
+  </body>
+</html>
